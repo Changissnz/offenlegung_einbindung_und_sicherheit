@@ -434,3 +434,16 @@ Hat die römische Gesellschaft womöglich die Neigung, Menschen zu verfolgen und
 Die Freiheit in der römischen Gesellschaft bedeutet für viele Römer den Verlust ihrer Privatsphäre. Verleumdungen, Falschdarstellungen, Propagandakampagnen – es scheint, als hätte Rom all seine Energie darauf verwendet, die Kunst der politischen Kriegsführung zu perfektionieren, während es für echte Wissenschaft kein Verständnis aufbringt; denn in ihrer Welt unterliegt alles der Herrschaft der römischen Götter. Und man erkennt die Wahrheit hinter diesen Ereignissen: wie die römischen Götter im letzten Jahrhundert stets die römischen Adligen begünstigt haben.
 
 – Ein Unbekannter stellt sarkastische Fragen, um das Überlaufen eines weiteren Mannes aus Rom zu erklären.
+
+Im Einklang mit dem Zeitgeist, 253 AD.
+---------------------------------------
+
+Kamerad! Hast du schon von der neuesten Großtat unseres Kaisers Aemilianus gehört? Er hat beschlossen, ausländische Experten an den Hof zu holen. Wie es seine Art ist – er ist ja ein überaus großzügiger Mann –, bewirtete er sie mit erlesenem Wein und anderen Gütern. Er wollte, dass sie etwas lockerer werden und ihre Zungen in Schwung kommen. Wie sich herausstellte, kamen in den Tagen darauf entscheidende Informationen über die Organisation und die Moral der Parther ans Licht.
+
+Das ist ein Grund zum Feiern, Kamerad! Wen scheren schon die vielen verschiedenen Völker, die überall in Rom umherlaufen? Da gibt es Untergangspropheten, maurische Vordenker einer eigenen Überlegenheit und germanische Splittergruppen – allesamt Themen, die bei unseren ach so streng organisierten römischen Behörden ganz oben auf der Prioritätenliste stehen. Und weißt du was? Niemand hat wirklich die Kontrolle. Doch Kaiser Aemilianus – er ist es, der die Fäden in der Hand hält.
+
+Es gibt Sorgen bezüglich der Truppen Valerians. Hinter vorgehaltener Hand äußern viele Soldaten in unseren Reihen ihre Bestürzung. Sie sind alles in allem eine erfahrenere Streitmacht; auch ihre Ausrüstung und ihre Kavallerie sind nicht zu unterschätzen. Doch wenn es um Parthia geht – jenes ferne Land –, dann legen sie ihre mürrische Schweigsamkeit ab und stimmen Gesänge an, die eindrucksvoll zeigen, wie sehr die römische Erziehung den Geist des Widerstands gegen die Perser bewahrt hat.
+
+Wenn wir feiern wollen, müssen wir wohl einen Weg finden, uns heimlich davonzustehlen. Aemilianus’ Politik erlaubt es den Truppen nicht, sich zurückzuziehen oder sich von Sicherheitsfragen zu distanzieren. Auch er selbst hat Bedenken hinsichtlich einer möglichen Verständigung mit der Fraktion Valerians bisher stets unter den Teppich gekehrt.
+
+– Ein römischer Soldat unbekannten Ranges versucht, ein festliches Entkommen zu organisieren
