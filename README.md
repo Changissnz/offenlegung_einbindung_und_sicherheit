@@ -494,3 +494,10 @@ Was die Qualität der römischen Disziplin betrifft, so fürchte ich, dass auch 
 Römische Amtsträger bemühen sich aktiv um die Befriedung von Regionen, wobei sie Enteignungen und Degradierungen als stabilisierende Maßnahmen betrachten. Natürlich ist dies eine Frage menschlicher Auslegung. Wie kann Unterdrückung von Natur aus stabilisierend wirken? In einem solchen Prozess bleiben das eigene Ego, persönliche Wünsche und die Verehrung römischer Größe zwangsläufig auf der Strecke. Wenn Rom zudem versucht, Völker von außerhalb seiner Kerngebiete einzugliedern, setzt es auf die Verlockung von Wohlstand und die Weckung von Begehrlichkeiten. Es ist nicht die lateinische Sprache, die Rom in erster Linie exportiert. Vielmehr ist es diese „Sprache“ – sofern man sie überhaupt so nennen kann –, die zu Roms wichtigstem Exportgut geworden ist. Rom tut dies um seiner selbst willen. Ein solcher Ansatz kann unmöglich durchgehend – oder vom Zentrum bis zur Peripherie – eine stabilisierende Wirkung entfalten.
 
 – Ein Mann, höchstwahrscheinlich aus einer der römischen Legionen, erörtert das „Partherproblem“ und die Art und Weise, wie Rom seine Untertanen integriert.
+
+Ein vorzeitiges Ende, 253 AD.
+------------------------------
+
+Weißt du, warum ich geschwiegen habe, alter Mann? Ich habe es nie für nötig gehalten, auf die Beleidigungen zu antworten, die du oder deine Söhne mir an den Kopf geworfen habt. Und warum? Die Antwort liegt auf der Hand – es sei denn natürlich, man ist ein verblendeter Fanatiker, der sich in den Dienst finanzieller Interessen gestellt hat. Du warst Teil eines Regimes – eines römischen Regimes, wohlgemerkt –, doch damit ist es nun vorbei. Der Beweis dafür ist, dass ich es bin, der jetzt vor dir steht. Anstelle der „Ehre“ einer Kreuzigung – ein Schicksal, das deinen Söhnen vorbehalten bleibt – wird mein Stellvertreter dich enthaupten. Gibt es letzte Worte, die ich deinen Angehörigen überbringen soll?
+
+– Ein Befehlshaber einer römischen Militäreinheit hält einen kurzen Monolog vor staatlich angeordneten Hinrichtungen.
