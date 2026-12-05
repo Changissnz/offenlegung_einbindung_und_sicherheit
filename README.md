@@ -532,3 +532,14 @@ Ich habe auch mit seinem Bruder gesprochen. Er erzählte mir, dass er seine eige
 Natürlich ist dieser Mann ein Verfechter der Monogamie. Doch in gewisser Hinsicht sticht diese Aussage für mich besonders hervor; Es offenbart einen bewussten Selbstausschluss aus der breiteren Gesellschaft.
 
 – Eine Frau erzählt einer Freundin von den persönlichen Problemen ihres zukünftigen Ehemanns.
+
+Eine ehrliche Erklärung, 254 AD.
+----------------------------------
+
+Ich werde Ihnen sagen, warum ich Ihren Ehemann habe töten lassen. Er war für die Verwaltung des städtischen Systems in einem Teil Hispaniens zuständig. Er hat seine Aufgabe katastrophal erfüllt. Um es vorsichtig auszudrücken: Er hat inländische Terroristen unterstützt. Bei diesen Leuten handelte es sich ursprünglich um Migranten. Sie waren eigentlich damit betraut, für die Sicherheit der Gemeinschaft zu sorgen. Stattdessen kursierten Gerüchte, dass sie in alle möglichen Dinge verwickelt waren – Dinge, die darauf abzielten, Menschen zu verletzen, zu verstümmeln oder zu töten.
+
+Als ich befördert wurde, ließ ich folglich Ihren Ehemann hinrichten. Er stand ganz oben auf meiner Liste. Er war einfach untragbar. Womöglich war er homosexuell – zumindest deuteten seine tiefgreifenden, geradezu obsessiven Interessen an den Aktivitäten anderer Männer darauf hin. Und die römische Behörde hatte ihn ausgerechnet mit dieser Aufgabe betraut. Nun ja, die Stellenbeschreibung passt wohl. Auch bei der wirtschaftlichen Verwaltung hat er völlig versagt. Unter seiner Führung kam die Wirtschaft der gesamten Provinz zum Erliegen, und viele Frauen sahen sich gezwungen, ihre Körper zu verkaufen. Der Grund dafür? Der Handel mit den Mauren – was für mich absolut keinen Sinn ergab.
+
+Das städtische System in Hispanien sollte eigentlich auf einer eigenständigen Binnenwirtschaft basieren. Stattdessen geriet man in eine Abhängigkeit von semitischen Migranten, die die landwirtschaftlichen Flächen bewirtschafteten. Und was die Häfen betrifft: Die Waren stammten überwiegend aus maurischen Quellen. Das Ergebnis war eine wirtschaftliche Depression, die die dort lebenden Bürger schwer traf.
+
+– Ein frisch beförderter römischer Bürokrat im Gespräch mit einer frischgebackenen Witwe
