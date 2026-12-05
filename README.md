@@ -543,3 +543,26 @@ Als ich befördert wurde, ließ ich folglich Ihren Ehemann hinrichten. Er stand 
 Das städtische System in Hispanien sollte eigentlich auf einer eigenständigen Binnenwirtschaft basieren. Stattdessen geriet man in eine Abhängigkeit von semitischen Migranten, die die landwirtschaftlichen Flächen bewirtschafteten. Und was die Häfen betrifft: Die Waren stammten überwiegend aus maurischen Quellen. Das Ergebnis war eine wirtschaftliche Depression, die die dort lebenden Bürger schwer traf.
 
 – Ein frisch beförderter römischer Bürokrat im Gespräch mit einer frischgebackenen Witwe
+
+Das schöne und friedliche Hispania, 254 AD.
+-------------------------------------------
+
+Viele in Hispania, insbesondere Angehörige patrizischer Familien, würden behaupten, dass diese Provinzen zum Inbegriff römischen Wohlstands geworden sind. Sie versichern ihren Angehörigen und Geschäftspartnern: „Während im übrigen Rom turbulente Zeiten herrschen, lässt es sich hier gut leben.“ Dies sagen sie natürlich, ohne selbst zu arbeiten oder irgendeinem Gewerbe nachzugehen. Die Germanen haben heutzutage zwar keine Schwierigkeiten mit der Metallverarbeitung, doch dieses Handwerk und die damit verbundene Arbeit behalten sie ganz für sich. Die Menschen hier in der Hitze Hispanias fragen sich oft, wie ein solches Leben wohl aussehen mag. Die hispanischen Statthalter und Aufseher haben natürlich strenge Verbote gegen die Herstellung von Waffen erlassen. Sie behaupten: „Das führt unweigerlich zu Krieg und Blutvergießen.“ Was sie hingegen nicht aussprechen, ist: „Wir wissen genau, dass die meisten von euch vom Geldfluss ausgeschlossen sind, in einer Hölle der Untätigkeit leben und geradezu dazu gedrängt werden, Verbrechen zu begehen – nur damit wir uns durch Steuern und Knechtschaft an euch bereichern können.“
+
+„Wie oben, so unten“ – das gilt so nicht, solange man noch am Leben ist. Zwar sind sowohl die oberen als auch die unteren Schichten von Fäulnis durchzogen, doch mit den jeweiligen Ständen gehen unterschiedliche Erwartungen einher. So erwartet man von Populisten gemeinhin, dass sie weniger gebildet, kultiviert oder feinfühlig sind; oft sprechen sie lediglich die niederen Instinkte an, vor allem Gier und Begierde. Sie greifen mit einer gewissen Selbstverständlichkeit zur Gewalt. Soweit ich weiß, wurde Hispania schon immer von Populisten regiert – allerdings von solchen, die semitische Einwanderer dazu ermutigen, sich hier niederzulassen. Mehr Knechtschaft, mehr Freiheit – oder besser gesagt: mehr freie Knechtschaft.
+
+Ich habe nichts dagegen, dass semitische Völker hierherströmen, um sich eine neue Heimat aufzubauen. Sie sind fleißige Menschen und bringen eine reiche Kultur mit. Doch sobald sie erst einmal ihre eigenen Institutionen errichtet haben – was längst geschehen ist –, tritt ihre ethnische Identität in den Vordergrund und bestimmt ihr Denken und Handeln. Bei den Italienern verhält es sich ganz genauso. Es gibt einfach keine Möglichkeit, sich durch Arbeit für sie eine Perspektive zu erarbeiten, wenn man in einer niederen Schicht festgehalten wird.
+
+In diesen Provinzen Hispaniens werden konservative Werte auf eine völlig entgleiste Weise ausgelegt. Man hält die Römer aus Italien ja schon für konservativ, was ihre Bräuche angeht – aber hier in Hispanien? Versuch mal, hier voranzukommen. Versuch mal, ein eigenständiges Leben zu führen. Es ist schlicht unmöglich.
+
+„Oh, du hast hart gearbeitet? Na gut, dann machen wir dich eben zum Vorarbeiter.“
+
+„Oh, du bist klug und aufgeweckt? Pass bloß auf, dass du nicht *zu* schlau wirst. Du stehst immer noch in der Pflicht gegenüber den römischen Göttern und der hiesigen Gemeinschaft – und wir werden unser Bestes tun, um dich bloß nicht in die Freiheit zu entlassen.“
+
+Sie behaupten, das sei der beste Weg, um den Frieden zu bewahren. Meiner Ansicht nach haben diese Provinzen jedoch still und stetig an Rückhalt im römischen Kernland verloren. Das liegt am Mangel an Unternehmungsgeist in den Provinzen und an ihrem sturen Festhalten daran, sich aus der Reichspolitik Roms herauszuhalten. Das geht von der Führungsschicht aus – und diese Haltung wird bis auf Leute wie mich heruntergereicht. Weißt du, was das eigentlich ist? Man könnte es „Kastration“ nennen. Sie tun das, um potenzielle Bedrohungen für den hispanischen Status quo zu „kastrieren“. Im Grunde sollen wir alle hierbleiben, bis wir sterben.
+
+Hat man etwa den größten Pharao Ägyptens wiederauferstehen lassen, damit er über diese Provinzen herrscht?
+
+Wenn ich einen der kürzlich eingewanderten Semiten frage, schauen sie mich an, als wäre ich verrückt geworden. Sie sind mit ihrer Großfamilie hierhergekommen, haben Arbeit gefunden und sich gut eingelebt. Für sie ist das wie ein großes Abenteuer – eine völlig neue Welt, nachdem sie den Fängen der arabischen Autokraten entkommen sind. Deshalb sehen sie die Probleme nicht. Ich aber schon. Und ich sage euch: Die hiesige Führung bereitet Menschen wie mir eine schwierige Zukunft. Das Römische Reich ist instabil. Es könnte durchaus sein, dass sie von den germanischen Heeren zurückgedrängt werden. Und dann schicken sie ihre unfähigsten Idioten hierher, damit die uns regieren und beherrschen.
+
+– Ein Mann in einer Stadt in Hispanien äußert seine Sorgen über drohende Schwierigkeiten, die sich hinter der politischen Fassade verbergen.
