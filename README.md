@@ -601,4 +601,4 @@ Fabius versteht das nicht. Er weiß seinen Zorn nur auf verschiedenste Weise zum
 
 Ich habe versucht, mit ihm zu reden – auch wenn sein Denken ihn immer wieder in diese rein hypothetische Welt abdriften lässt. Ich sagte zu ihm: „Strebe nach Frieden, und du wirst Frieden finden. Aber dann – bitte bereue es später nicht.“ 
 
-- Eine Frau klagt einer Freundin ihr Leid über ihre Eheprobleme.
+— Eine Frau vertraut sich einer Freundin an und spricht über ihre Eheprobleme.
