@@ -638,3 +638,13 @@ Da ich in Wohlstand hineingeboren wurde, weiß ich: Die beste Strategie, diesen 
 Die von Hispania eingeführte soziale Absicherung ist zweifellos ein Akt der Subversion. Wenn ich das schon so empfinde, dann kann ich nur allzu gut nachvollziehen, dass Fabius es um ein Vielfaches stärker wahrnimmt. Seine Frau ist eine überaus gewöhnliche Frau, geplagt von Unsicherheiten, die ihr eigentlich schon in ihrer Jugend oder im frühen Erwachsenenalter hätten ausgetrieben werden müssen. Fabius weiß, dass sie – gemessen an ihrer Denk- und Lebensweise – bestenfalls dem Mittelstand angehört. Sie ist gewiss eine gute Frau, doch trägt sie kaum dazu bei, dass Menschen ihres Standes nach den Sternen greifen könnten. Fabius zeigt einerseits eine resignierte Haltung, wenn es darum geht, seinen Horizont zu erweitern, empfindet andererseits aber tiefen Unmut darüber, sich vor anderen rechtfertigen zu müssen – ganz gleich, ob es sich um einen römischen Vizekönig handelt oder nicht. Er tritt auf wie ein sesshafter Mann, behält sich jedoch das Recht vor, alles hinter sich zu lassen – seinen Besitz, seine Familie, sogar seine eigene Frau. Und ich glaube, einige Leute hier in der Stadt beginnen, seine Einstellung mit wachsender Sorge zu betrachten.
 
 – Ein Bekannter des Fabius äußert sich gegenüber einer ungenannten Person über ihn.
+
+Eine mündliche Warnung, 254 AD.
+-------------------------------
+
+Ich sage es dir direkt ins Gesicht, du subsaharisch-afrikanisches Schwein. Um es höflich auszudrücken: Verschwinde! Es steht Leuten wie dir nicht zu, über mich zu urteilen. Ich werde dafür sorgen, dass du in den kommenden Jahren getötet wirst –
+es sei denn, du änderst dein Verhalten grundlegend. Ich will nichts mit dir zu tun haben. Ich habe kein Bedürfnis danach, dass du über mich sprichst. Und ich möchte dich nicht einmal ansehen. Dein Anblick ist eine schwere Sünde, ein Schandfleck in meinem ohnehin schon trostlosen Dasein.
+
+Nimm dir das zu Herzen – es sei denn, du möchtest, dass Gift durch deine Adern fließt. Ich weiß, dass deinesgleichen nur auf eines aus ist: auf bloßes Fleisch und fließendes Blut. Ich schwöre dir: Du wirst getötet, noch bevor du überhaupt die Fäuste gegen mich erheben kannst.
+
+– Fabius richtet eine drohende Warnung an einen Migranten aus Afrika – als Reaktion auf vermeintliche Beleidigungen.
