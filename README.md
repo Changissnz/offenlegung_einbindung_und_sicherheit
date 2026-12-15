@@ -751,6 +751,8 @@ Die religiösen Autoritäten hier sind nutzlos geworden. Sie verstehen weder die
 
 Sie versuchten, Fabius als einen Mann darzustellen, der vom Teufel verführt worden sei. Als sich kein Teufel finden ließ, ließen sie einen Mann kreuzigen, der im Verdacht stand, dem zoroastrischen Glauben anzuhängen.
 
+Die hispanischen Autoritäten unterziehen benachteiligte Menschen dem, was ich als „die jüdischen Tests“ bezeichne. Wer Alternativen bevorzugt, fällt durch. Wer die Intelligenz dieser Autoritäten infrage stellt, fällt ebenfalls durch. Und die meisten von ihnen sind nicht einmal Juden.
+
 Das ist Hispania. Es ist hinter Gallia und Germania zurückgefallen – in so gut wie jeder Hinsicht, außer vielleicht nach der römischen Definition von Zivilisation. Und da Hispania zudem als Schwesterregion Italiens gilt, bewegt es sich in einem höchst fragwürdigen Umfeld. Ich habe erfahren, was Fabius – der mutmaßliche Drahtzieher – im Vorfeld des Anschlags geäußert hat. Natürlich taten die meisten Leute öffentlich ab, was er zu sagen hatte.
 
 „Das Geschwätz eines Narzissten.“
@@ -760,5 +762,9 @@ Das ist Hispania. Es ist hinter Gallia und Germania zurückgefallen – in so gu
 „Wir müssen jetzt eingreifen und ihn zum Schweigen bringen, denn die Götter haben es uns so befohlen.“
 
 Sollte Hispania weiterhin den Weg einer schwachen Unabhängigkeit beschreiten – als bloßes, untergeordnetes Anhängsel des römischen Italiens –, wird der Verfall nur weiter voranschreiten. Ein verstärktes Eingreifen des kaiserlichen Roms wird zweifellos das Leben einiger Kämpfer fordern. Doch durch dieses Eingreifen wird sich die Lage letztlich zum Besseren wenden.
+
+Der Römer nimmt die Kritik nicht auf die leichte Schulter. Er setzt Spione ein, um den vermeintlichen Dissidenten in Hispania zu terrorisieren. Die Sorgen und Opfer des Römers sind von anderer Art als das Schicksal der Gekreuzigten – bis sein Haus niedergebrannt und seine Frau vor seinen Augen enthauptet wird.
+
+Es ist eine denkbar ungünstige Zeit für eine gütliche Einigung, wie die Eskalation beweist. Ein konstruktiver Austausch ist nicht mehr möglich.
 
 – Ein weiterer unzufriedener Mann aus Hispania äußert seine Vorstellungen davon, was geschehen soll.
