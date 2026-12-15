@@ -723,7 +723,7 @@ Wie ist es möglich, dass Leute wie ihr – und die Statthalter Hispanias – es
 
 – Die letzten Worte des Fabius, eines der mutmaßlichen Drahtzieher hinter einem Terroranschlag in Hispania.
 
-Das Problem mit der Moral im gesamten Römischen Reich, 255 AD.
+Das Problem mit der Moral im römischen Hispanien, 255 AD.
 ---------------------------------------------------------------
 
 Ich versuche, nicht darauf zu achten, was die Leute hier im römischen Hispanien so von sich geben.
