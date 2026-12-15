@@ -739,3 +739,22 @@ Ein Heide kann Moral ebenso gut verstehen wie ein Angehöriger einer strengeren 
 Nach dem Vorfall um Fabius – der von Römern außerhalb Hispaniens als ein von parthischen Spionen inszenierter Angriff dargestellt wurde – dürfte der Druck auf die hiesigen Führungspersönlichkeiten noch weiter zugenommen haben. Das kaiserliche Rom wird zweifellos verstärkt Ressourcen darauf verwenden, den politischen Einfluss der Christen zu untergraben. Wer sich über die Missstände in Hispania unter der christlichen Ordnung beklagt, könnte unter der Herrschaft des kaiserlichen Roms – das als Ersatz für die regionale Verwaltung fungiert – womöglich sogar noch schlechtere Bedingungen vorfinden.
 
 – Ein Bewohner Hispaniens, der nicht in die dortigen politischen Angelegenheiten verstrickt ist, prognostiziert ein weiteres Vordringen des kaiserlichen Roms.
+
+Eine Perspektive auf den Terroranschlag in Hispania, 255 AD.
+------------------------------------------------------------
+
+Ich wünsche mir, dass hier in Hispania noch mehr Menschen sterben. Das ist nur angemessen, angesichts der Schwere der Lage. Vor etwa einem Jahrzehnt war Hispania wohlhabend, weil es liberal war. Es herrschte ein perfektes Gleichgewicht zwischen Bergbau, Landwirtschaft und den Künsten. Hispania ermöglichte es seinen einheimischen Bewohnern, ihr Glück anderswo im Römischen Reich zu suchen – vielleicht in einem anderen urbanen Zentrum. In den letzten Jahren haben die Menschen hier begonnen, die Dinge so zu sehen, wie sie wirklich sind. Die Führung behauptet, es herrsche Frieden. Sie schiebt die Schuld auf die „Außenwelt“. Doch was genau ist diese „Außenwelt“? Sind es die semitischen Migranten, die meist weitaus begabter sind und eine deutlich höhere Arbeitsbereitschaft zeigen als die hiesigen Bewohner? Oder sind es die Gallier, die hier in Hispania wirtschaftlich weitaus erfolgreicher sind und zudem zunehmend politischen Einfluss ausüben?
+
+Hispania ließ diese Einflüsse zu. Es gestattete nur wenigen Bewohnern, ihr Leben andernorts zu führen – ein Privileg, das sie Hispania später zurückzahlen mussten. Als die Handelsnetzwerke zusammenbrachen und die städtischen Zentren infolge von Seuchen und Missmanagement entvölkert wurden, kehrten die Menschen nach Hispania zurück. Bergleute – zugrunde gegangen an Erschöpfung, Unterernährung und der völligen Auszehrung ihres Körpers. Ärzte – denen es untersagt war, nach Erkenntnissen für bessere Heilmethoden zu suchen – griffen stattdessen zu giftigen Tinkturen, die sie als Heilmittel anpriesen. Künstler – die willkürlichen Überprüfungen ausgesetzt waren, unter dem Verdacht, aufrührerische oder gotteslästerliche Ansichten zu hegen. Bauern – die schlichtweg ausgeraubt wurden. Ich spreche hier ausdrücklich für die Gefallenen – nicht für jene wenigen Glücklichen, denen es gelang, sich die politische Macht mit den Patriziern zu teilen.
+
+Das ist Hispania. Es ist hinter Gallia und Germania zurückgefallen – in so gut wie jeder Hinsicht, außer vielleicht nach der römischen Definition von Zivilisation. Und da Hispania zudem als Schwesterregion Italiens gilt, bewegt es sich in einem höchst fragwürdigen Umfeld. Ich habe erfahren, was Fabius – der mutmaßliche Drahtzieher – im Vorfeld des Anschlags geäußert hat. Natürlich taten die meisten Leute öffentlich ab, was er zu sagen hatte.
+
+„Das Geschwätz eines Narzissten.“
+
+„Die Götter verfluchen ihn – mischen wir uns also nicht ein.“
+
+„Wir müssen jetzt eingreifen und ihn zum Schweigen bringen, denn die Götter haben es uns so befohlen.“
+
+Sollte Hispania weiterhin den Weg einer schwachen Unabhängigkeit beschreiten – als bloßes, untergeordnetes Anhängsel des römischen Italiens –, wird der Verfall nur weiter voranschreiten. Ein verstärktes Eingreifen des kaiserlichen Roms wird zweifellos das Leben einiger Kämpfer fordern. Doch durch dieses Eingreifen wird sich die Lage letztlich zum Besseren wenden.
+
+– Ein weiterer unzufriedener Mann aus Hispania äußert seine Vorstellungen davon, was geschehen soll.
