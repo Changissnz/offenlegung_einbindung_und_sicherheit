@@ -747,6 +747,10 @@ Ich wünsche mir, dass hier in Hispania noch mehr Menschen sterben. Das ist nur 
 
 Hispania ließ diese Einflüsse zu. Es gestattete nur wenigen Bewohnern, ihr Leben andernorts zu führen – ein Privileg, das sie Hispania später zurückzahlen mussten. Als die Handelsnetzwerke zusammenbrachen und die städtischen Zentren infolge von Seuchen und Missmanagement entvölkert wurden, kehrten die Menschen nach Hispania zurück. Bergleute – zugrunde gegangen an Erschöpfung, Unterernährung und der völligen Auszehrung ihres Körpers. Ärzte – denen es untersagt war, nach Erkenntnissen für bessere Heilmethoden zu suchen – griffen stattdessen zu giftigen Tinkturen, die sie als Heilmittel anpriesen. Künstler – die willkürlichen Überprüfungen ausgesetzt waren, unter dem Verdacht, aufrührerische oder gotteslästerliche Ansichten zu hegen. Bauern – die schlichtweg ausgeraubt wurden. Ich spreche hier ausdrücklich für die Gefallenen – nicht für jene wenigen Glücklichen, denen es gelang, sich die politische Macht mit den Patriziern zu teilen.
 
+Die religiösen Autoritäten hier sind nutzlos geworden. Sie verstehen weder die Wirtschaft noch das Militär oder die Politik. Dennoch behaupten sie – durch indirekte Andeutungen –, für alle in diesen Bereichen sprechen und sie vertreten zu können.
+
+Sie versuchten, Fabius als einen Mann darzustellen, der vom Teufel verführt worden sei. Als sich kein Teufel finden ließ, ließen sie einen Mann kreuzigen, der im Verdacht stand, dem zoroastrischen Glauben anzuhängen.
+
 Das ist Hispania. Es ist hinter Gallia und Germania zurückgefallen – in so gut wie jeder Hinsicht, außer vielleicht nach der römischen Definition von Zivilisation. Und da Hispania zudem als Schwesterregion Italiens gilt, bewegt es sich in einem höchst fragwürdigen Umfeld. Ich habe erfahren, was Fabius – der mutmaßliche Drahtzieher – im Vorfeld des Anschlags geäußert hat. Natürlich taten die meisten Leute öffentlich ab, was er zu sagen hatte.
 
 „Das Geschwätz eines Narzissten.“
