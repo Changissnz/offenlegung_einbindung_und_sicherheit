@@ -796,8 +796,8 @@ Wenn eine hochgestellte Person den ersten Angriff führt, entspringt dies meist 
 
 — Ein namenloser Mann, der nicht an den römischen Helden glaubt
 
-Der Kaiser plant seine nächsten Schritte
-----------------------------------------------
+Der Kaiser plant seine nächsten Schritte, 255 AD.
+--------------------------------------------------
 
 Der amtierende Kaiser Valerianus ist ein Paradebeispiel für die typisch römische Doppelzüngigkeit. In der Hauptstadt Rom gibt sich Valerianus als Anhänger republikanischer Ideale. Seine Verlautbarungen betonen eine römische Identität, die sich als in sich geschlossen, wohlwollend und – im Sinne der griechischen Tradition – weltoffen präsentiert. Es ist eine Form von bescheidenem Elitarismus. Nach außen hin verfolgt er jedoch eine ganz andere Politik: Sie ist übergriffig, lockt eine Vielzahl von Menschen unterschiedlichster Herkunft in einen erbitterten Wettbewerb, bietet diesen Akteuren im Gegenzug aber nicht annähernd genug Sicherheit. Es ist das klassische römische Spiel. Mein Großvater hat das nicht durchschaut – er war ein einfacher Mann vom Land, ein Germane. Ich hingegen bin in der Stadt aufgewachsen und habe am eigenen Leib erfahren, was Diskriminierung und ein minderwertiger Universalismus bedeuten. Genau das ist es, was das Römische Reich von Grund auf zu bieten hat. Es gibt gezielte Versuche, die Menschen durch Geld, materielle Güter, Luxus und Prestige zu verwirren. Es gibt Gefolgsleute, die einen dazu drängen, ein verfrühtes und irrationales Martyrium zu suchen. Und es gibt Menschen, die einfach nie genug bekommen können.
 
