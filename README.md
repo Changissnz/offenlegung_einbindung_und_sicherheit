@@ -818,3 +818,21 @@ Kaiser Valerian sieht sich mit einer Vielzahl von Problemen konfrontiert. Er mus
 Ich glaube, sein Feldzug gegen die Parther ist von vornherein zum Scheitern verurteilt – es sei denn, es gelingt ihm, durch geschicktere Täuschungsmanöver weitere germanische Völker für seine Sache zu gewinnen. Gegenwärtig gleicht seine Herrschaft der einer kleinen Republik, obwohl sein Machtbereich ein riesiges Territorium umfasst, das bis nach Nordafrika reicht. Was die Parther selbst betrifft, so hat er nur eine sehr vage Vorstellung davon, wer sie eigentlich sind.
 
 — Ein Germane im Gespräch mit einem anderen über den Partherfeldzug.
+
+Wahrung der Rangordnung, Integration um des Friedens willen, 255 AD.
+---------------------------------------------------------------------
+
+Wer hat es zugelassen, dass der Jude zum Richter wird, während dem Deutschen die Rolle des Beschützers zugewiesen ist? Das ist das Werk der Römer.
+Ja, auch ich bin ein Römer; und indem ich das Handeln dieser Gestalten schweigend hinnehme, mache ich mich mitschuldig an der Art, wie sie unsere Gesellschaft formen. Ich bin schuldig, weil ich ein Teil dieses römischen Systems bin.
+
+Warum dieses Lächeln? Niemand, den ich kenne und der bei klarem Verstand ist, lächelt ohne Grund. Für mich ist das kein Gruß. Es ist ein Ausdruck von Sieg oder Einschüchterung. Ein Römer lächelt mich an – vielleicht hat er mich gerade durch das römische Gesellschaftssystem ausgeraubt, ohne mich jemals direkt anzurühren. Er lächelt, weil er sich auf Kosten dessen bereichert hat, was er mir weggenommen hat.
+
+Den ganzen Tag spreche ich von nichts anderem als von dem Metall, mit dem ich arbeite. Mit jedem, dem ich bei meiner Arbeit begegne, erörtere ich Fakten, Maße, Lieferanten und die Abnehmer dieser Waren. Das lässt mich in ihren Augen vernünftig erscheinen. Man hält mich für einen ordentlichen, funktionierenden Menschen, weil meine Worte und Taten ausschließlich meinem beruflichen Wirken gewidmet sind.
+
+Manchmal stelle ich mir vor, eine bedeutendere Rolle in der Gesellschaft zu spielen. Doch seit einem Jahr beneide ich die Menschen in dieser Gesellschaft nicht mehr. Ich spüre ihre Rastlosigkeit und ihre Unsicherheiten, während sie darum kämpfen, so viele Geschäfte wie möglich abzuschließen – oft für höchst zweifelhafte Unternehmungen. Der Partherfeldzug zum Beispiel. Ich sehe es ganz einfach: Menschen stellen Forderungen an andere, und manche bilden sich ein, sie hätten größere Ansprüche als ihre Mitmenschen. Ein Satz, der bestens dazu geeignet ist, Konflikte zu schüren, lautet: „Ich schulde dir nichts, und ich bin dir gegenüber zu keinerlei Rechenschaft verpflichtet.“
+
+Lass uns über unseren Sohn sprechen. Er geht auf die dreißig zu. Sieht er aus wie ein abscheuliches Monster? Ist er dumm? Ein Krimineller? Nichts von alledem. Und doch findet er keine Frau – einfach deshalb, weil unsere Familie vom römischen Staat an den Rand gedrängt wurde. Ein Mann, der fünf Jahre jünger war als er, konnte unmittelbar nach seinem Abschluss an der Akademie heiraten. Sein Lebensweg war von Anfang an vorgezeichnet – eine klassische Geschichte vom „glücklichen Ende“, wie sie die Römer nur allzu gerne hören. Der maurische Freund unseres Sohnes bekleidet heute einen Rang, der weit über den eines einfachen Vorarbeiters hinausgeht; er leitet Wirtschaftsunternehmen, erteilt seinen Arbeitern Anweisungen und trägt einen weitaus vornehmeren Titel.
+
+Vielleicht ist das auch gut so. Vielleicht nimmt das Leben in Rom heutzutage einfach genau diesen Lauf. Es ist, als wären die Schicksale der Menschen längst besiegelt – als würde sich alles nach einem Drehbuch abspielen, das von Gott geschrieben wurde. Und genau das liefert die perfekte Erklärung für die Politik des Valerianus: Er verarmt die römische Bürgerschaft, um das römische Heer zu finanzieren – ein Heer, das in Wahrheit zu einem großen Teil aus germanischen Truppen besteht.
+
+— Ein Mann im Gespräch mit seiner Frau nach einem langen Arbeitstag.
