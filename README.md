@@ -836,3 +836,18 @@ Lass uns über unseren Sohn sprechen. Er geht auf die dreißig zu. Sieht er aus 
 Vielleicht ist das auch gut so. Vielleicht nimmt das Leben in Rom heutzutage einfach genau diesen Lauf. Es ist, als wären die Schicksale der Menschen längst besiegelt – als würde sich alles nach einem Drehbuch abspielen, das von Gott geschrieben wurde. Und genau das liefert die perfekte Erklärung für die Politik des Valerianus: Er verarmt die römische Bürgerschaft, um das römische Heer zu finanzieren – ein Heer, das in Wahrheit zu einem großen Teil aus germanischen Truppen besteht.
 
 — Ein Mann im Gespräch mit seiner Frau nach einem langen Arbeitstag.
+
+Ein weiterer Berater, eine weitere Meinung, 255 AD.
+----------------------------------------------------
+
+Solange die Spione aktiv bleiben, besteht die Gefahr des Terrorismus fort, Imperator. Ich glaube nicht, dass Ihr das Prinzip dahinter verstanden habt. Ich möchte weder aufdringlich noch beleidigend wirken, doch eine gewisse Klarstellung ist durchaus angebracht. Es gibt kein greifbares Ziel, da diese Methode alles im Dunkeln lässt. Meiner Ansicht nach nehmen die Spannungen immer weiter zu, bis sie in blanke Wut umschlagen – was schließlich zu einem Angriff einer abtrünnigen Gruppe führt, die fast ausschließlich aus römischen Bürgern besteht.
+
+Sagt mir: Gibt es hier eine übergeordnete Strategie, oder handelt es sich lediglich um ein abgekartetes Spiel, um Konflikte zu schüren und anschließend im Namen Roms als „Beschützer“ aufzutreten? Ich vermute, Ihr fürchtet die Demokratie, Imperator. Eure republikanische Philosophie – sofern man sie überhaupt so nennen kann – wird von den Politikern in Eurem Lager völlig missverstanden. Was ist der Kern der Republik? Die Familie, nicht wahr? Doch eine Republik, die auf einem solchen Fundament ruht, kann kaum weitreichend sein. Dennoch beansprucht sie das alleinige Recht, über das Volk zu herrschen.
+
+Ich schlage keineswegs vor, dass Ihr dem Beispiel der jüdischen Demokraten folgen solltet. Manche – mich eingeschlossen – sind der Ansicht, dass die prekäre Lage in vielen römischen Provinzen auf den ideologischen Einfluss genau dieser Demokraten zurückzuführen ist. Sie machen alles handlungsunfähig, behandeln die Menschen wie Kinder und maßen sich ständig an, im Namen anderer zu sprechen. Die Schlimmsten unter ihnen gleichen übergriffigen, kontrollsüchtigen Eltern.
+
+Ich lege Euch dringend nahe, zu überdenken, wie Ihr Eure Macht innerhalb der Verwaltung festigen könnt. Nur so werdet Ihr den Weg zum Sieg in Eurem Partherfeldzug finden. Dieser Feldzug ist ein wahres Schlangennest – nicht etwa, weil Eure Gegner fähiger wären als Rom, sondern weil die ungezügelte Wildheit der germanischen Stämme Eure Bemühungen zersplittert. Und vergesst nicht: Ihr habt es mit Söldnern zu tun.
+
+Ihr habt den Rang eines Imperators auf rechtmäßige Weise erlangt – anders als jener Usurpator, der selbst verraten wurde. Doch dieser Rang garantiert keineswegs, dass die vielen Ebenen unter Euch auch weiterhin Euren Befehlen folgen werden. Die Umstände ändern sich – im Sommer wie im Winter. Vielleicht ist eine strengere Disziplin in euren Reihen erforderlich – und damit meine ich nicht den Einsatz weiterer Spione. Es wäre womöglich an der Zeit, einen Schritt zurückzutreten und sich auf die Probleme zu konzentrieren, die wirklich von Bedeutung sind.
+
+– Ein politischer Berater äußert Kritik gegenüber Kaiser Valerian
