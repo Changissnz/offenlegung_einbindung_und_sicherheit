@@ -155,7 +155,6 @@ dass der Frieden gewahrt bleibt.
 
 – Eine Analyse von Aufständischen
 
-
 Zwei Brüder entzweien sich, 253 AD.
 -----------------------------------
 
@@ -236,15 +235,6 @@ Man könnte nun meinen, diese „bastardhaften Cousins“ seien besser, da sie n
 „Alle Barbaren müssen den von Rom vorgegebenen Weg beschreiten“, sagen sie. Sie behaupten, dies sei rechtmäßig – eine Art Prüfung für eine gute, moderne römische Bürgerschaft. Ich denke nur, dass die Verantwortlichen für den Test nach dessen Abschluss ruhig schutzlos sterben können.
 
 – Ein Mann lässt sich gegenüber einem Freund über seinen Frust mit der römischen Gesellschaft aus.
-
-
-
-
-
-
-
-
-
 
 Die Offenbarungen eines Römers aus der gehobenen Gesellschaft, 253 AD.
 --------------------------------------------------------------------
@@ -378,9 +368,9 @@ Diese Römer sind nicht in der Lage, irgendetwas auf dem ordentlichen Rechtsweg 
 
 Ich begrüße es, wenn Römer einander verraten. Am liebsten würde ich den Schädel eines Spaniers als Gefäß für den Wein benutzen, den mir die Gallier anbieten. Ich sehe die Dinge, wie sie sind – denn ich habe nie zu ihnen gehört. Ich lasse römische Gangster für geschäftliche Zwecke zu, denn auch sie kennen die verabscheuungswürdige Natur von Königen und Kaisern: die Untreue. Sie beschwerten sich über unkontrollierte Migration – und deshalb üben die Machthaber nun Druck auf mich und mein Volk aus.
 
-Für ihre Steuereinnahmen ist das eigentlich ziemlich schade. Wir planen, zurück in den Osten aufzubrechen – dorthin, wo es weniger Romane gibt und auch weniger faule Heuchler.
+Für ihre Steuereinnahmen ist das eigentlich ziemlich schade. Wir planen, zurück in den Osten aufzubrechen – dorthin, wo es weniger Römer gibt und auch weniger faule Heuchler.
 
-– Ein namenloser Mann hält eine kurze Abschiedsrede an einen Roman, bevor er aufbricht.
+– Ein namenloser Mann hält eine kurze Abschiedsrede an einen Römer, bevor er aufbricht.
 
 Was die römische Expansion falsch gemacht hat, 253 AD. 
 -------------------------------------------------------
