@@ -879,4 +879,4 @@ Es ist nicht so, dass ich diesen Germanen den Tod wünschte. Im Gegenteil: Ich m
 
 Gewiss, es geht hier nicht um ethnische Herkunft oder Abstammung. Und doch macht sich das Erbe bemerkbar. Eine mangelhafte Verteilung der römischen Truppen. Rassistisch geprägte Rivalitäten. Solche Probleme sind für unsere Leute eine allzu verlockende Gelegenheit – da können sie einfach nicht untätig bleiben!
 
-– Ein Gote, höchstwahrscheinlich von königlichem Stand, im Gespräch mit einem gotischen Anführer.
+– Eine gotische Frau, höchstwahrscheinlich von königlichem Rang, im Gespräch mit einem gotischen Anführer.
