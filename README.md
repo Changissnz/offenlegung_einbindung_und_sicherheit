@@ -901,7 +901,7 @@ Unabhängig davon, wie man die Unterschiede zwischen den gallischen Provinzen un
 Was Caesar lehrte, indem er sich für das Herrschen statt für das Lehren entschied, 256 AD.
 -------------------------------------------------------------------------------------------
 
-In den letzten Jahren hat das kaiserliche Rom für viele den Weg in den Untergang geebnet – und zwar gerade durch die Art und Weise, wie es seine Bevölkerung erzieht. Bleiben Sie einen Moment bei mir. Ich weiß, dass das, was ich Ihnen nun sagen werde, Ihnen vielleicht den Appetit verdirbt, Ihre Libido dämpft oder Ihre Begierden in eine Richtung lenkt, die Sie später bereuen könnten.
+In den letzten Jahren hat das imperiale Rom für viele den Weg in den Untergang geebnet, zu einem großen Teil aufgrund der Art und Weise, wie es seine Bevölkerung erzieht. Bleiben Sie einen Moment bei mir. Ich weiß, dass das, was ich Ihnen nun sagen werde, Ihnen vielleicht den Appetit verdirbt, Ihre Libido dämpft oder Ihre Begierden in eine Richtung lenkt, die Sie später bereuen könnten.
 
 Wo Geld im Spiel ist, wo blinder Gehorsam gefordert wird und wo falsche Freundschaften gedeihen – da ist ein Verbrechen der Mächtigen meist nicht weit. Das ist das wahre Gesicht des „römischen“ Establishments – jenes mächtigen, prunkvollen Roms, mein Freund.
 
