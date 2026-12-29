@@ -925,8 +925,8 @@ Ich bin mir ziemlich sicher, dass sich beide Kaiser sehr wohl bewusst sind, dass
 
 – Ein Mann sinniert über die Ambitionen ziviler Führungspersönlichkeiten in einem nicht näher benannten römischen Gebiet.
 
-Wenn der Lehrer zum Geliebten wird, 256 AD.
---------------------------------------------
+Wenn der Lehrer zum Sexualpartner wird, 256 AD.
+------------------------------------------------
 
 Ich verstehe diese Welt, in der wir leben, nicht. Es scheint, als hätten mich meine Augen getäuscht – mein Herz jagte Männern hinterher, die mich nie wollten. Mein Lehrer, der mehr als fünfzehn Jahre älter ist als ich, hat mir unerwartet eine neue Perspektive eröffnet.
 
