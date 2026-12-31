@@ -952,3 +952,14 @@ Sie machte sich etwas vor, indem sie an unendliche Möglichkeiten bei der Wahl e
 Ich vermute, sie gehört zu jener Art von Frau, die sich tatsächlich wünscht, geführt zu werden. Sie hält die meisten Männer ihres Alters und sozialen Hintergrunds für ungeeignet. Sie gibt sich lediglich der Vorstellung hin, sie strebe nach Universalität und Gleichheit; Gleichzeitig sehnt sie sich jedoch nach einem männlichen Sexualpartner, dem sie sich unterordnen kann – jemandem, von dem sie Anweisungen entgegennimmt –, anstatt Worte und Besitztümer mit jemandem auf Augenhöhe zu teilen. Im Grunde ist sie eine Elitaristin. Eine Elitaristin, die an Sklaverei glaubt und sich ihr freiwillig unterwirft – allerdings nur gegenüber jemandem, den sie als überlegen betrachtet. Das Gespräch ermöglichte es mir jedoch, mich in das Gefühl der Unsicherheit hineinzuversetzen, das manche Menschen erleben. Einige meiner anderen Freunde sind sich des Status, den sie genießt – ein Status, der tatsächlich aus ihrer familiären Herkunft herrührt –, sehr wohl bewusst.
 
 – Eine Frau in Gallien erzählt von etwas, das ihr einst eine Freundin berichtet hat.
+
+Ich empfinde kein Mitleid für Schwarze, denn sie sind durchaus wettbewerbsfähig, 256 AD.
+-----------------------------------------------------------------------------------------
+
+Es sind nun mehr als zwei Jahre vergangen, seit Kaiser Aemilianus – ein Mohr – an die Macht kam. Im gesamten Reich mehren sich Berichte über zunehmende Gewalt, in die verschiedene Minderheitengruppen verwickelt sind. Überraschenderweise sind es nicht die Juden, sondern die Schwarzen, die besonders unter einer negativen Behandlung zu leiden haben.
+
+Mehr gibt es dazu meinerseits nicht zu sagen. Viel mehr kann ich ohnehin nicht tun. Sie kennen ja die demografische Lage im Römischen Reich – die unterschiedlichen Bevölkerungsgruppen, Römer verschiedenster Hautfarben und Herkunft. Sie lassen sich dazu verleiten, einander zu hassen. Es ist nur so, dass die Schwarzen – aufgrund ihrer auffälligen Hautfarbe – immer wieder in die schlechtesten sozialen und wirtschaftlichen Lagen gedrängt werden. Es ist mir ein Rätsel. Vielleicht sollte ein Mohr oder ein Gallier auf dem Marktplatz auftreten und die Ursachen dieser Ungleichheit erklären – um kurz darauf wegen des Verdachts auf aufrührerisches Verhalten verhaftet zu werden.
+
+Hier ist eine Liste mit Namen. Ich empfehle Ihnen, den Befehl zu erteilen, diese Personen im Auge zu behalten – für den Fall, dass sie sich ungebührlich verhalten. Wir brauchen in diesem Teil des Landes keine weiteren Unruhen.
+
+– Ein Beamter der römischen Verwaltung, höchstwahrscheinlich aus einer bedeutenden Stadt in der Nähe der Hauptstadt.
